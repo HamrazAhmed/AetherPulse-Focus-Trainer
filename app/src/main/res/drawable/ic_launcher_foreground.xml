@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Breathing Petals / Waves -->
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 54, 28 C 68, 28 80, 40 80, 54 C 80, 68 68, 80 54, 80 C 40, 80 28, 68 28, 54 C 28, 40 40, 28 54, 28 Z" />
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M 54, 35 C 64.5, 35 73, 43.5 73, 54 C 73, 64.5 64.5, 73 54, 73 C 43.5, 73 35, 64.5 35, 54 C 35, 43.5 43.5, 35 54, 35 Z" />
+    <!-- Radiant Focus Petals -->
+    <path
+        android:strokeColor="#A78BFA"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M 54, 22 L 54, 30 M 54, 78 L 54, 86 M 22, 54 L 30, 54 M 78, 54 L 86, 54" />
+    <!-- Central Focus Orb -->
+    <path
+        android:fillColor="#F0FDFA"
+        android:pathData="M 54, 54 m -7, 0 a 7,7 0 1,0 14,0 a 7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 54, 54 m -3, 0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0" />
+</vector>
